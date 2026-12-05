@@ -4294,11 +4294,12 @@
     "researchArea": "Microbiology",
     "status": {
       "mailed": true,
-      "replyReceived": false,
+      "replyReceived": true,
       "followUpNeeded": false
     },
-    "mailedAt": "2026-08-25",
-    "replySummary": "BOUNCE 2026-08-25: Bounced: Access denied (Outlook/UBC). Email undeliverable"
+    "mailedAt": "2026-12-04",
+    "replySummary": "Replied 2026-12-04: no longer accepting graduate students.",
+    "replyDate": "2026-12-04"
   },
   {
     "name": "Nina Bhatt",
