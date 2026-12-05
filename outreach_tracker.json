@@ -6508,5 +6508,18 @@
     "status": "sent",
     "replyReceived": false,
     "replySummary": ""
+  },
+  {
+    "id": "mail-1796468444",
+    "name": "Shawn MacLellan",
+    "university": "University of New Brunswick",
+    "country": "Canada",
+    "email": "srm@unb.ca",
+    "subject": "Prospective Graduate Student in Bacterial Gene Regulation and Molecular Genetics",
+    "dateSent": "2026-11-12",
+    "timestamp": 1796468444,
+    "status": "sent",
+    "replyReceived": false,
+    "replySummary": ""
   }
 ]
