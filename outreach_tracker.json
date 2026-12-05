@@ -4988,21 +4988,6 @@
     "lastSentMessageId": "1a17861d43ea5827"
   },
   {
-    "id": "draft-1792931485-20",
-    "name": "msverma",
-    "university": "Purdue University",
-    "country": "USA",
-    "email": "msverma@purdue.edu",
-    "subject": "Prospective Graduate Student in Engineering Microbiomes and Biosensors",
-    "status": "draft",
-    "dateCreated": "2026-10-25",
-    "timestamp": 1792931485,
-    "draftId": "r1613145107020159727",
-    "replyReceived": false,
-    "replySummary": "",
-    "notes": "Gmail draft ready; not sent"
-  },
-  {
     "id": "draft-1792931485-21",
     "name": "zburcham",
     "university": "University of Tennessee",
@@ -6497,5 +6482,18 @@
     "notes": "Gmail reconciliation 2026-12-04; university cooldown applied",
     "replyNote": "Not accepting international students for this position.",
     "dateReply": "2026-12-04"
+  },
+  {
+    "id": "mail-1796467513",
+    "name": "Kangmin Duan",
+    "university": "University of Manitoba",
+    "country": "Canada",
+    "email": "kangmin.duan@umanitoba.ca",
+    "subject": "Prospective Graduate Student in Microbiome and Bacterial Pathogenesis",
+    "dateSent": "2026-11-03",
+    "timestamp": 1796467513,
+    "status": "sent",
+    "replyReceived": false,
+    "replySummary": ""
   }
 ]
