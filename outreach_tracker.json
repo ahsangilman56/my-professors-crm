@@ -6495,5 +6495,18 @@
     "status": "sent",
     "replyReceived": false,
     "replySummary": ""
+  },
+  {
+    "id": "mail-1796467515",
+    "name": "Denice Bay",
+    "university": "University of Manitoba",
+    "country": "Canada",
+    "email": "denice.bay@umanitoba.ca",
+    "subject": "Prospective MSc Student in Antimicrobial Resistance and Bacterial Membrane Biology",
+    "dateSent": "2026-11-02",
+    "timestamp": 1796467515,
+    "status": "sent",
+    "replyReceived": false,
+    "replySummary": ""
   }
 ]
