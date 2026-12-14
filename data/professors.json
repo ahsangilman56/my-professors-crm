@@ -252,7 +252,7 @@
       "followUpNeeded": false
     },
     "mailedAt": "2026-11-02",
-    "replySummary": "Dear applicant, Thank you very much for your email and interest in my lab. Please note that my lab is currently fully staffed and not recruiting new MS or PhD trainees. My lab website will inform about new openings in the future. Best of luck for your future. Kind regards, JD ​___________________________ Jan-Ulrik Dahl, Ph.D. Associate Professor of Microbiology Dr. Fred Gletten Endowed Chair of Biological Sciences Dahl Lab<https://about.illinoisstate.edu/jdahl1/> Illinois State University School"
+    "replySummary": "Dear applicant, Thank you very much for your email and interest in my lab. Please note that my lab is currently fully staffed and not recruiting new MS or PhD trainees. My lab website will inform about new openings in the future. Best of luck for your future. Kind regards, JD \u200b___________________________ Jan-Ulrik Dahl, Ph.D. Associate Professor of Microbiology Dr. Fred Gletten Endowed Chair of Biological Sciences Dahl Lab<https://about.illinoisstate.edu/jdahl1/> Illinois State University School"
   },
   {
     "id": "1776501698343",
@@ -732,7 +732,7 @@
     "replySummary": "I will be out of office through 11/11/2026. I will have minimal access to email during this period. Please contact the lab (515-294-1217 or 515-294-9411) for questions related to Bacteriology Section. If you need assistance from the ISU-VDL, contact the front desk at 515-294-1950, or by emailing to isuvdl@iastate.edu",
     "draftedAt": "2026-10-25",
     "draftId": "r2452493189202929895",
-    "draftSubject": "Prospective Research Master’s Student in Bacterial Genomics and Antimicrobial Resistance"
+    "draftSubject": "Prospective Research Master\u2019s Student in Bacterial Genomics and Antimicrobial Resistance"
   },
   {
     "id": "1777800000009",
@@ -821,7 +821,7 @@
     "replySummary": "",
     "draftedAt": "2026-10-25",
     "draftId": "r-48006438568332507",
-    "draftSubject": "Prospective Research Master’s Student in Veterinary Pathogen Genomics and Molecular Diagnostics"
+    "draftSubject": "Prospective Research Master\u2019s Student in Veterinary Pathogen Genomics and Molecular Diagnostics"
   },
   {
     "id": "1777800000016",
@@ -1471,7 +1471,7 @@
   },
   {
     "id": "1777800000055",
-    "name": "DÃÂÃÂ¶rte DÃÂÃÂ¶pfer",
+    "name": "D\u00c3\u0083\u00c2\u0083\u00c3\u0082\u00c2\u00b6rte D\u00c3\u0083\u00c2\u0083\u00c3\u0082\u00c2\u00b6pfer",
     "university": "University of Wisconsin-Madison",
     "country": "USA",
     "email": "dopfer@wisc.edu",
@@ -1488,7 +1488,7 @@
     "replySummary": "",
     "draftedAt": "2026-10-25",
     "draftId": "r-2968438524005240916",
-    "draftSubject": "Prospective Research Master’s Student in Antimicrobial Resistance Epidemiology and Food Safety"
+    "draftSubject": "Prospective Research Master\u2019s Student in Antimicrobial Resistance Epidemiology and Food Safety"
   },
   {
     "id": "1777800000056",
@@ -1987,7 +1987,7 @@
   {
     "id": "1787196816",
     "name": " Heli Viljakainen",
-    "university": "FolkhÃ¤lsan Research Center, Helsinki",
+    "university": "Folkh\u00c3\u00a4lsan Research Center, Helsinki",
     "country": "Finland",
     "email": "heli.viljakainen@helsinki.fi",
     "researchArea": "Gut Microbiome, Nutritional Epidemiology, Public Health",
@@ -2004,8 +2004,8 @@
   },
   {
     "id": "1787196817",
-    "name": " Matej OreÅ¡iÄ",
-    "university": "University of Eastern Finland / Ãrebro University",
+    "name": " Matej Ore\u00c5\u00a1i\u00c4\u008d",
+    "university": "University of Eastern Finland / \u00c3\u0096rebro University",
     "country": "Finland",
     "email": "matej.oresic@uef.fi",
     "researchArea": "Microbiome, Metabolomics, Lipidomics, Type 1 Diabetes",
@@ -2022,8 +2022,8 @@
   },
   {
     "id": "1787196818",
-    "name": " Jaakko LamminmÃ¤ki",
-    "university": "FolkhÃ¤lsan Research Center, Helsinki",
+    "name": " Jaakko Lamminm\u00c3\u00a4ki",
+    "university": "Folkh\u00c3\u00a4lsan Research Center, Helsinki",
     "country": "Finland",
     "email": "jaakko.lamminmaki@folkhalsan.fi",
     "researchArea": "Gut Microbiome, Allergy, Immunology",
@@ -2076,7 +2076,7 @@
   },
   {
     "id": "1787196821",
-    "name": " Ana Maria PirttilÃ¤",
+    "name": " Ana Maria Pirttil\u00c3\u00a4",
     "university": "University of Oulu",
     "country": "Finland",
     "email": "anna.pirttila@oulu.fi",
@@ -4955,7 +4955,7 @@
   },
   {
     "id": "1787338319420",
-    "name": "Dr Dragana Gagić",
+    "name": "Dr Dragana Gagi\u0107",
     "university": "Massey University",
     "country": "New Zealand",
     "email": "D.Gagic@massey.ac.nz",
@@ -5014,7 +5014,7 @@
     "university": "Massey University",
     "country": "New Zealand",
     "email": "J.McKenzie@massey.ac.nz",
-    "researchArea": "AMROH programme (Fleming Fund £2.3M), One Health AMR surveillance South Asia, COMBAT-AMR",
+    "researchArea": "AMROH programme (Fleming Fund \u00a32.3M), One Health AMR surveillance South Asia, COMBAT-AMR",
     "homepage": "https://www.massey.ac.nz/massey/expertise/profile.cfm?stref=947790",
     "researchProfile": "",
     "status": {
@@ -5702,7 +5702,7 @@
   },
   {
     "id": "1787422934285",
-    "name": "Séamus Fanning",
+    "name": "S\u00e9amus Fanning",
     "university": "University College Dublin",
     "country": "Ireland",
     "email": "sfanning@ucd.ie",
@@ -7215,7 +7215,7 @@
   },
   {
     "id": "1788685392",
-    "name": "André Hudson",
+    "name": "Andr\u00e9 Hudson",
     "university": "Rochester Institute of Technology",
     "country": "United States",
     "email": "aohsbi@rit.edu",
@@ -7729,7 +7729,7 @@
     "replySummary": "",
     "draftedAt": "2026-10-25",
     "draftId": "r-6312302927563767170",
-    "draftSubject": "Prospective Research Master’s Student in Animal Microbiome and Gut Brain Biology"
+    "draftSubject": "Prospective Research Master\u2019s Student in Animal Microbiome and Gut Brain Biology"
   },
   {
     "id": "1788685422",
@@ -7780,7 +7780,7 @@
       "followUpNeeded": false
     },
     "mailedAt": "2026-09-07",
-    "replySummary": "Explained that admission to Cornell’s Microbiology PhD program must come before discussing lab placement and provided admissions requirements."
+    "replySummary": "Explained that admission to Cornell\u2019s Microbiology PhD program must come before discussing lab placement and provided admissions requirements."
   },
   {
     "id": "1788685425",
@@ -8183,7 +8183,7 @@
     "replySummary": "Professor replied that no positions are available at this time.",
     "draftedAt": "2026-10-25",
     "draftId": "r665236996308582215",
-    "draftSubject": "Prospective Research Master’s Student in Food Microbiology and Gut Microbiome",
+    "draftSubject": "Prospective Research Master\u2019s Student in Food Microbiology and Gut Microbiome",
     "replyDate": "2026-10-30",
     "lastSentMessageId": "1a1829a0625b4d1f",
     "lastReplyMessageId": "1a18e2fe6497108d"
@@ -8368,7 +8368,7 @@
     "replySummary": "",
     "draftedAt": "2026-10-25",
     "draftId": "r6461316094968625285",
-    "draftSubject": "Prospective Research Master’s Student in Gastrointestinal Microbiology and Host Microbiome"
+    "draftSubject": "Prospective Research Master\u2019s Student in Gastrointestinal Microbiology and Host Microbiome"
   },
   {
     "id": "1788685458",
@@ -8834,7 +8834,7 @@
     "replySummary": "",
     "draftedAt": "2026-10-25",
     "draftId": "r4520034707173258068",
-    "draftSubject": "Prospective Research Master’s Student in Microbial Pathogenesis and Host Cell Biology"
+    "draftSubject": "Prospective Research Master\u2019s Student in Microbial Pathogenesis and Host Cell Biology"
   },
   {
     "id": "1788685484",
@@ -8889,7 +8889,7 @@
     "replySummary": "Hi, Thanks for your email. PanGram suggests that it wasn't actually written by you, but mostly by AI. Is that true? If so, I have zero interest in working with people who use AI, especially if they don't self disclose that use. Pat [image: Screenshot 2026-11-09 at 09.55.16.png] On Mon, Nov 9, 2026 at 9:54 AM Md Abu Ahsan Gilman < gilman5519@stu.gau.edu.bd> wrote: > Dear Professor Schloss, > > I hope you are doing well. I am Md Abu Ahsan Gilman, and I completed my > Doctor of Veterinary Medicine ",
     "draftedAt": "2026-10-25",
     "draftId": "r2287624177468774118",
-    "draftSubject": "Prospective Research Master’s Student in Microbiome Ecology and Microbial Evolution"
+    "draftSubject": "Prospective Research Master\u2019s Student in Microbiome Ecology and Microbial Evolution"
   },
   {
     "id": "1788685487",
@@ -9046,7 +9046,7 @@
     "replySummary": "",
     "draftedAt": "2026-10-25",
     "draftId": "r873389153479658391",
-    "draftSubject": "Prospective Research Master’s Student in Poultry Microbiology and Antimicrobial Resistance"
+    "draftSubject": "Prospective Research Master\u2019s Student in Poultry Microbiology and Antimicrobial Resistance"
   },
   {
     "id": "1788685496",
@@ -10114,7 +10114,7 @@
   },
   {
     "id": "1788685556",
-    "name": "Michelle A. O’Malley",
+    "name": "Michelle A. O\u2019Malley",
     "university": "University of California Santa Barbara",
     "country": "USA",
     "email": "momalley@ucsb.edu",
@@ -10900,7 +10900,7 @@
   },
   {
     "id": "1789618526824",
-    "name": "Luz Adriana Puentes Jácome",
+    "name": "Luz Adriana Puentes J\u00e1come",
     "university": "York University",
     "country": "Canada",
     "email": "lpuentes@yorku.ca",
@@ -11040,7 +11040,7 @@
     "university": "The University of Texas at Austin",
     "country": "USA",
     "email": "amanda.koltz@austin.utexas.edu",
-    "researchArea": "microbiome ecology, host–microbe interactions, and One Health environmental biology",
+    "researchArea": "microbiome ecology, host\u2013microbe interactions, and One Health environmental biology",
     "homepage": "",
     "researchProfile": "",
     "status": {
@@ -11051,7 +11051,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-4441676475546145938",
-    "draftSubject": "Prospective Research Master’s Student in Microbiome Ecology and Environmental Health",
+    "draftSubject": "Prospective Research Master\u2019s Student in Microbiome Ecology and Environmental Health",
     "replySummary": ""
   },
   {
@@ -11071,7 +11071,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r6571490235829799157",
-    "draftSubject": "Prospective Master’s by Research Student in Environmental Microbiology and Water Research",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Environmental Microbiology and Water Research",
     "replySummary": ""
   },
   {
@@ -11091,7 +11091,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-2535348482610624466",
-    "draftSubject": "Prospective Master’s by Research Student in Antimicrobial Resistance and Bacterial Genomics",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Antimicrobial Resistance and Bacterial Genomics",
     "replySummary": ""
   },
   {
@@ -11111,7 +11111,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-180138318246185785",
-    "draftSubject": "Prospective Master’s by Research Student in Microbial Ecology and Environmental Biotechnology",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbial Ecology and Environmental Biotechnology",
     "replySummary": ""
   },
   {
@@ -11131,7 +11131,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r2215163184905175846",
-    "draftSubject": "Prospective Master’s by Research Student in Microbiome and Nutritional Health",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbiome and Nutritional Health",
     "replySummary": ""
   },
   {
@@ -11151,7 +11151,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r297940940431101033",
-    "draftSubject": "Prospective Master’s by Research Student in Microbiome and Metagenomics",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbiome and Metagenomics",
     "replySummary": ""
   },
   {
@@ -11171,7 +11171,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r9038055129318675378",
-    "draftSubject": "Prospective Master’s by Research Student in Microbial Genomics and Animal Health",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbial Genomics and Animal Health",
     "replySummary": ""
   },
   {
@@ -11191,7 +11191,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r3695970276196111476",
-    "draftSubject": "Prospective Master’s by Research Student in Molecular Microbiology and Vaccinology",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Molecular Microbiology and Vaccinology",
     "replySummary": ""
   },
   {
@@ -11211,7 +11211,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r7999602689218403561",
-    "draftSubject": "Prospective Master’s by Research Student in One Health Antimicrobial Resistance",
+    "draftSubject": "Prospective Master\u2019s by Research Student in One Health Antimicrobial Resistance",
     "replySummary": ""
   },
   {
@@ -11231,7 +11231,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-5866813171973536834",
-    "draftSubject": "Prospective Master’s by Research Student in Microbiome and Environmental Biotechnology",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbiome and Environmental Biotechnology",
     "replySummary": ""
   },
   {
@@ -11251,7 +11251,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r847358122849519375",
-    "draftSubject": "Prospective Master’s by Research Student in Veterinary Pathogen Biology and Molecular Diagnostics",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Veterinary Pathogen Biology and Molecular Diagnostics",
     "replySummary": ""
   },
   {
@@ -11271,7 +11271,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-7208106448728876117",
-    "draftSubject": "Prospective Master’s by Research Student in Microbiology and Vaccine Immunology",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbiology and Vaccine Immunology",
     "replySummary": ""
   },
   {
@@ -11291,7 +11291,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-3040036218153141542",
-    "draftSubject": "Prospective Master’s by Research Student in Foodborne AMR and Host Microbe Interactions",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Foodborne AMR and Host Microbe Interactions",
     "replySummary": ""
   },
   {
@@ -11311,7 +11311,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-6932487812274246128",
-    "draftSubject": "Prospective Master’s by Research Student in Microbiome and Metagenomics",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbiome and Metagenomics",
     "replySummary": ""
   },
   {
@@ -11331,7 +11331,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r3454658093334640467",
-    "draftSubject": "Prospective Master’s by Research Student in Microbiome and Metagenomics",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbiome and Metagenomics",
     "replySummary": ""
   },
   {
@@ -11351,7 +11351,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-5585650160285811977",
-    "draftSubject": "Prospective Master’s by Research Student in Pathogen Genomics and Genomic Epidemiology",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Pathogen Genomics and Genomic Epidemiology",
     "replySummary": ""
   },
   {
@@ -11371,7 +11371,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r3832651913355313855",
-    "draftSubject": "Prospective Master’s by Research Student in Bacterial Pathogenomics and Antimicrobial Resistance",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Bacterial Pathogenomics and Antimicrobial Resistance",
     "replySummary": ""
   },
   {
@@ -11391,7 +11391,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r3487288794125803776",
-    "draftSubject": "Prospective Master’s by Research Student in Healthcare Associated Infection and Microbial Genomics",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Healthcare Associated Infection and Microbial Genomics",
     "replySummary": ""
   },
   {
@@ -11411,7 +11411,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r5491193378571447337",
-    "draftSubject": "Prospective Master’s by Research Student in Bacterial Genomics and Antimicrobial Resistance",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Bacterial Genomics and Antimicrobial Resistance",
     "replySummary": ""
   },
   {
@@ -11431,7 +11431,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r-4022101896907864526",
-    "draftSubject": "Prospective Master’s by Research Student in Microbial Genomics and Antimicrobial Resistance",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbial Genomics and Antimicrobial Resistance",
     "replySummary": ""
   },
   {
@@ -11451,7 +11451,7 @@
     },
     "draftedAt": "2026-10-25",
     "draftId": "r7127021711859312134",
-    "draftSubject": "Prospective Master’s by Research Student in Microbial Genomics and Antimicrobial Resistance",
+    "draftSubject": "Prospective Master\u2019s by Research Student in Microbial Genomics and Antimicrobial Resistance",
     "replySummary": ""
   },
   {
@@ -11514,5 +11514,22 @@
     "draftedAt": "2026-10-31",
     "draftId": "r9098987383394317578",
     "draftSubject": "Prospective Graduate Student in Food Safety and Veterinary Microbiology"
+  },
+  {
+    "id": "1797283591163",
+    "name": "Alexander Yitbarek",
+    "university": "McGill University",
+    "country": "Canada",
+    "email": "alex.yitbarek@mcgill.ca",
+    "researchArea": "poultry microbiome and antimicrobial resistance",
+    "homepage": "",
+    "researchProfile": "https://www.mcgill.ca/animal/staff/alexander-yitbarek",
+    "status": {
+      "mailed": false,
+      "replyReceived": false,
+      "followUpNeeded": false
+    },
+    "mailedAt": null,
+    "replySummary": ""
   }
 ]
