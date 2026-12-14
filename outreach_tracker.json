@@ -222,8 +222,8 @@
     "replyReceived": true,
     "replySummary": "Away until Aug 25; auto-reply with delayed response notice",
     "replyDate": "2026-08-20",
-    "replyNote": "Auto-reply only — watch inbox",
-    "notes": "Auto-reply only — watch inbox"
+    "replyNote": "Auto-reply only \u2014 watch inbox",
+    "notes": "Auto-reply only \u2014 watch inbox"
   },
   {
     "id": "mail-1787233188",
@@ -427,8 +427,8 @@
     "replyReceived": false,
     "replySummary": "",
     "replyDate": "2026-08-20",
-    "replyNote": "Positive reply — interested in lab",
-    "notes": "Positive reply — interested in lab"
+    "replyNote": "Positive reply \u2014 interested in lab",
+    "notes": "Positive reply \u2014 interested in lab"
   },
   {
     "id": "mail-1787393548-tiedjej",
@@ -443,8 +443,8 @@
     "replyReceived": true,
     "replyDate": "2026-08-21",
     "replySummary": "I'm sorry but I'm retired.",
-    "notes": "Retired — do not contact",
-    "replyNote": "Retired — do not contact"
+    "notes": "Retired \u2014 do not contact",
+    "replyNote": "Retired \u2014 do not contact"
   },
   {
     "id": "draft_wbeauvai@purdue.edu",
@@ -558,8 +558,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -573,8 +573,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -588,8 +588,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -603,8 +603,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -618,7 +618,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Rejected - no capacity",
     "replyReceived": true,
     "replySummary": "No capacities to take on another researcher",
@@ -635,8 +635,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -650,8 +650,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -665,8 +665,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -680,8 +680,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -695,8 +695,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -710,7 +710,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Rejected - retired",
     "replyReceived": true,
     "replySummary": "Retired, laboratory closed, no longer host PhD students",
@@ -727,8 +727,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -742,7 +742,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Rejected - retiring soon",
     "replyReceived": true,
     "replySummary": "Winding down group for retirement in couple years",
@@ -759,8 +759,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -774,8 +774,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -806,7 +806,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "POSITIVE - interested but funding dependent",
     "replyReceived": true,
     "replySummary": "Keen to welcome motivated PhD students; perennial issue is funding",
@@ -823,8 +823,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -838,8 +838,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -853,8 +853,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -868,8 +868,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -883,7 +883,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Auto-reply - away until Sept 1",
     "replyReceived": true,
     "replySummary": "On carers leave until September 1st",
@@ -900,7 +900,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Rejected - wrong professor cited",
     "replyReceived": true,
     "replySummary": "Confused with another researcher (Claire E Dodd)",
@@ -917,8 +917,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -932,8 +932,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -947,8 +947,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -962,8 +962,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -977,8 +977,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -992,7 +992,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Genuine professor-specific funding rejection received 2026-09-04.",
     "replyReceived": true,
     "replySummary": "No funding for PhD students; advised applying through a DTP or CDT program.",
@@ -1009,8 +1009,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1024,8 +1024,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_anna.walduck@rmit.edu.au",
@@ -1039,7 +1039,7 @@
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
     "notes": "Replied 2026-08-25: no funding for new students; advised advertised project + scholarship route",
-    "replyNote": "Draft ready — send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": true,
     "replyDate": "2026-08-25",
     "replySummary": "no funding for new students; advised advertised project + scholarship route"
@@ -1055,8 +1055,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_david.lynn@flinders.edu.au",
@@ -1070,7 +1070,7 @@
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
     "notes": "Replied 2026-08-25: not taking new PhD students",
-    "replyNote": "Draft ready — send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": true,
     "replyDate": "2026-08-25",
     "replySummary": "not taking new PhD students"
@@ -1086,8 +1086,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_olumide.odeyemi@utas.edu.au",
@@ -1100,8 +1100,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_d.williamson@griffith.edu.au",
@@ -1114,8 +1114,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_l.marques@latrobe.edu.au",
@@ -1128,8 +1128,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_simon.chen@qut.edu.au",
@@ -1142,8 +1142,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_philip.hansbro@uts.edu.au",
@@ -1156,8 +1156,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_martyn.kirk@anu.edu.au",
@@ -1171,7 +1171,7 @@
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
     "notes": "Replied 2026-08-25: not taking students",
-    "replyNote": "Draft ready — send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": true,
     "replyDate": "2026-08-25",
     "replySummary": "not taking students"
@@ -1188,7 +1188,7 @@
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
     "notes": "Replied 2026-08-25: just retired",
-    "replyNote": "Draft ready — send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": true,
     "replyDate": "2026-08-25",
     "replySummary": "just retired"
@@ -1204,8 +1204,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_anton.peleg@monash.edu",
@@ -1218,8 +1218,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_m.schembri@uq.edu.au",
@@ -1233,7 +1233,7 @@
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
     "notes": "Replied 2026-08-25: no suitable position available in lab",
-    "replyNote": "Draft ready — send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": true,
     "replyDate": "2026-08-25",
     "replySummary": "no suitable position available in lab"
@@ -1249,8 +1249,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown"
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "draft_bhowden@unimelb.edu.au",
@@ -1263,7 +1263,7 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Rejected - no capacity",
     "replyReceived": true,
     "replySummary": "Not accepting new PhD or Master's students",
@@ -1282,7 +1282,7 @@
     "timestamp": "2026-08-23T12:18:16Z",
     "sendAfter": "2026-08-27",
     "note": "Hold until 2026-08-27 - same-university send cooldown",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Rejected - program structure limitation",
     "replyReceived": true,
     "replyDate": "2026-08-25",
@@ -1314,8 +1314,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false,
     "replySummary": "BOUNCE 2026-08-25: Bounced: Access denied (Outlook/UBC). Email undeliverable"
   },
@@ -1330,8 +1330,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1345,8 +1345,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1360,8 +1360,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1426,8 +1426,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1441,8 +1441,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1456,8 +1456,8 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1505,7 +1505,7 @@
     "dateSent": "2026-08-25",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Genuine professor-specific rejection received 2026-09-08.",
     "replyReceived": true,
     "replySummary": "Professor retired and is not accepting new collaborators.",
@@ -1522,7 +1522,7 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
     "replyNote": "Rejected - retiring",
     "replyReceived": true,
     "replySummary": "Will retire soon",
@@ -1539,8 +1539,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1554,8 +1554,8 @@
     "dateSent": "2026-08-26",
     "dateCreated": "2026-08-23",
     "timestamp": "2026-08-23T12:18:16Z",
-    "notes": "Draft ready — send after cooldown",
-    "replyNote": "Draft ready — send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown",
+    "replyNote": "Draft ready \u2014 send after cooldown",
     "replyReceived": false
   },
   {
@@ -1604,8 +1604,8 @@
     "replyReceived": false,
     "replySummary": "",
     "sendAfter": null,
-    "replyNote": "Draft ready — send after cooldown",
-    "notes": "Draft ready — send after cooldown"
+    "replyNote": "Draft ready \u2014 send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "prof-1777800000005",
@@ -1636,8 +1636,8 @@
     "replyReceived": false,
     "replySummary": "",
     "sendAfter": null,
-    "replyNote": "Draft ready — send after cooldown",
-    "notes": "Draft ready — send after cooldown"
+    "replyNote": "Draft ready \u2014 send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "prof-1777800000037",
@@ -1652,8 +1652,8 @@
     "replyReceived": false,
     "replySummary": "",
     "sendAfter": null,
-    "replyNote": "Draft ready — send after cooldown",
-    "notes": "Draft ready — send after cooldown"
+    "replyNote": "Draft ready \u2014 send after cooldown",
+    "notes": "Draft ready \u2014 send after cooldown"
   },
   {
     "id": "prof-1777800000042",
@@ -1734,7 +1734,7 @@
     "replySummary": "Retired",
     "sendAfter": null,
     "replyNote": "Rejected - retired",
-    "notes": "Draft ready — Human milk IgA E. ramosum paper cited",
+    "notes": "Draft ready \u2014 Human milk IgA E. ramosum paper cited",
     "replyDate": "2026-08-26"
   },
   {
@@ -1785,7 +1785,7 @@
     "replySummary": "",
     "sendAfter": null,
     "replyNote": "Pending draft",
-    "notes": "Draft ready — Ionophore narAB paper cited"
+    "notes": "Draft ready \u2014 Ionophore narAB paper cited"
   },
   {
     "id": "prof-1787505172771",
@@ -1958,7 +1958,7 @@
     "timestamp": 1755600000,
     "status": "replied - rejected",
     "replyReceived": true,
-    "replySummary": "Dear applicant, Thank you very much for your email and interest in my lab. Please note that my lab is currently fully staffed and not recruiting new MS or PhD trainees. My lab website will inform about new openings in the future. Best of luck for your future. Kind regards, JD ​___________________________ Jan-Ulrik Dahl, Ph.D. Associate Professor of Microbiology Dr. Fred Gletten Endowed Chair of Biological Sciences Dahl Lab<https://about.illinoisstate.edu/jdahl1/> Illinois State University School",
+    "replySummary": "Dear applicant, Thank you very much for your email and interest in my lab. Please note that my lab is currently fully staffed and not recruiting new MS or PhD trainees. My lab website will inform about new openings in the future. Best of luck for your future. Kind regards, JD \u200b___________________________ Jan-Ulrik Dahl, Ph.D. Associate Professor of Microbiology Dr. Fred Gletten Endowed Chair of Biological Sciences Dahl Lab<https://about.illinoisstate.edu/jdahl1/> Illinois State University School",
     "notes": "Rejected application",
     "replyNote": "Explicitly reports no current capacity, funding, or student opening.",
     "replyDate": "2026-11-02",
@@ -2025,7 +2025,7 @@
     "dateCreated": "2026-08-26",
     "timestamp": "2026-08-26T05:13:43Z",
     "status": "sent",
-    "notes": "Draft ready — CRISPRi-seq PTH inhibitor paper cited",
+    "notes": "Draft ready \u2014 CRISPRi-seq PTH inhibitor paper cited",
     "dateSent": "2026-08-26",
     "replyReceived": false
   },
@@ -2101,7 +2101,7 @@
   },
   {
     "id": "draft-aohbsc@rit.edu",
-    "name": "André Hudson",
+    "name": "Andr\u00e9 Hudson",
     "university": "Rochester Institute of Technology",
     "country": "United States",
     "email": "aohsbi@rit.edu",
@@ -2532,7 +2532,7 @@
     "timestamp": 1788788461,
     "status": "replied - informational",
     "replyReceived": true,
-    "replySummary": "Explained that admission to Cornell’s Microbiology PhD program must come before discussing lab placement and provided admissions requirements.",
+    "replySummary": "Explained that admission to Cornell\u2019s Microbiology PhD program must come before discussing lab placement and provided admissions requirements.",
     "notes": "Assistant Professor | Official Cornell University portal verified | Bacterial signal transduction, biofilm formation, and molecular microbiology",
     "source": "https://cals.cornell.edu/people/lisa-marie-nisbett",
     "replyNote": "Informational/admissions-guidance reply received 2026-09-07.",
@@ -2703,12 +2703,12 @@
     "timestamp": 1788786615,
     "status": "replied - rejected",
     "replyReceived": true,
-    "replySummary": "Lab at full capacity for the next several years; SIUE offers only a master’s program, no PhD-level students.",
-    "notes": "Lab at full capacity for the next several years; SIUE offers only a master’s program, no PhD-level students.",
+    "replySummary": "Lab at full capacity for the next several years; SIUE offers only a master\u2019s program, no PhD-level students.",
+    "notes": "Lab at full capacity for the next several years; SIUE offers only a master\u2019s program, no PhD-level students.",
     "source": "https://www.siue.edu/artsandsciences/biology/sdisalv/",
     "replyDate": "2026-09-14",
     "dateReplied": "2026-09-14",
-    "replyNote": "Lab at full capacity for the next several years; SIUE offers only a master’s program, no PhD-level students."
+    "replyNote": "Lab at full capacity for the next several years; SIUE offers only a master\u2019s program, no PhD-level students."
   },
   {
     "id": "prof-1788458708480",
@@ -3839,7 +3839,7 @@
     "replyReceived": false,
     "replySummary": "",
     "sendAfter": null,
-    "notes": "Professor | Official Université Laval profile verified | Bacterial viruses, CRISPR-Cas systems, phage biology, microbial genetics and antimicrobial applications",
+    "notes": "Professor | Official Universit\u00e9 Laval profile verified | Bacterial viruses, CRISPR-Cas systems, phage biology, microbial genetics and antimicrobial applications",
     "source": "https://www.ibis.ulaval.ca/en/research/research-teams/sylvain-moineau-en/"
   },
   {
@@ -3951,7 +3951,7 @@
     "university": "University of Florida",
     "country": "USA",
     "email": "cjobin@ufl.edu",
-    "subject": "Prospective Graduate Student in Microbiome and Host–Microbe Interactions",
+    "subject": "Prospective Graduate Student in Microbiome and Host\u2013Microbe Interactions",
     "dateSent": "2026-09-15",
     "timestamp": 1789475763,
     "status": "sent",
@@ -4064,7 +4064,7 @@
   },
   {
     "id": "mail-1789581553",
-    "name": "Karina Gutiérrez García",
+    "name": "Karina Guti\u00e9rrez Garc\u00eda",
     "university": "University of Arizona",
     "country": "United States",
     "email": "kgutierrezg@arizona.edu",
@@ -5190,7 +5190,7 @@
     "university": "University of Wollongong",
     "country": "Australia",
     "email": "faisal_hai@uow.edu.au",
-    "subject": "Prospective Master’s by Research Student in Environmental Microbiology and Water Research",
+    "subject": "Prospective Master\u2019s by Research Student in Environmental Microbiology and Water Research",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5207,7 +5207,7 @@
     "university": "Adelaide University",
     "country": "Australia",
     "email": "anna.sheppard@adelaide.edu.au",
-    "subject": "Prospective Master’s by Research Student in Antimicrobial Resistance and Bacterial Genomics",
+    "subject": "Prospective Master\u2019s by Research Student in Antimicrobial Resistance and Bacterial Genomics",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5224,7 +5224,7 @@
     "university": "Edith Cowan University",
     "country": "Australia",
     "email": "e.watkin@ecu.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbial Ecology and Environmental Biotechnology",
+    "subject": "Prospective Master\u2019s by Research Student in Microbial Ecology and Environmental Biotechnology",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5241,7 +5241,7 @@
     "university": "Southern Cross University",
     "country": "Australia",
     "email": "jessica.bayes@scu.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbiome and Nutritional Health",
+    "subject": "Prospective Master\u2019s by Research Student in Microbiome and Nutritional Health",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5258,7 +5258,7 @@
     "university": "Flinders University",
     "country": "Australia",
     "email": "robert.edwards@flinders.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbiome and Metagenomics",
+    "subject": "Prospective Master\u2019s by Research Student in Microbiome and Metagenomics",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5275,7 +5275,7 @@
     "university": "University of Technology Sydney",
     "country": "Australia",
     "email": "garry.myers@uts.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbial Genomics and Animal Health",
+    "subject": "Prospective Master\u2019s by Research Student in Microbial Genomics and Animal Health",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5292,7 +5292,7 @@
     "university": "Griffith University",
     "country": "Australia",
     "email": "k.seib@griffith.edu.au",
-    "subject": "Prospective Master’s by Research Student in Molecular Microbiology and Vaccinology",
+    "subject": "Prospective Master\u2019s by Research Student in Molecular Microbiology and Vaccinology",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5309,7 +5309,7 @@
     "university": "Murdoch University",
     "country": "Australia",
     "email": "s.abraham@murdoch.edu.au",
-    "subject": "Prospective Master’s by Research Student in One Health Antimicrobial Resistance",
+    "subject": "Prospective Master\u2019s by Research Student in One Health Antimicrobial Resistance",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5326,7 +5326,7 @@
     "university": "Western Sydney University",
     "country": "Australia",
     "email": "b.singh@westernsydney.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbiome and Environmental Biotechnology",
+    "subject": "Prospective Master\u2019s by Research Student in Microbiome and Environmental Biotechnology",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5343,7 +5343,7 @@
     "university": "Charles Sturt University",
     "country": "Australia",
     "email": "tvanniasinkam@csu.edu.au",
-    "subject": "Prospective Master’s by Research Student in Veterinary Pathogen Biology and Molecular Diagnostics",
+    "subject": "Prospective Master\u2019s by Research Student in Veterinary Pathogen Biology and Molecular Diagnostics",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5360,7 +5360,7 @@
     "university": "James Cook University",
     "country": "Australia",
     "email": "andreas.kupz@jcu.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbiology and Vaccine Immunology",
+    "subject": "Prospective Master\u2019s by Research Student in Microbiology and Vaccine Immunology",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5377,7 +5377,7 @@
     "university": "University of Canberra",
     "country": "Australia",
     "email": "claire.obrien@canberra.edu.au",
-    "subject": "Prospective Master’s by Research Student in Foodborne AMR and Host Microbe Interactions",
+    "subject": "Prospective Master\u2019s by Research Student in Foodborne AMR and Host Microbe Interactions",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5394,7 +5394,7 @@
     "university": "Curtin University",
     "country": "Australia",
     "email": "jose.caparros-martin@curtin.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbiome and Metagenomics",
+    "subject": "Prospective Master\u2019s by Research Student in Microbiome and Metagenomics",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5411,7 +5411,7 @@
     "university": "Queensland University of Technology",
     "country": "Australia",
     "email": "gene.tyson@qut.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbiome and Metagenomics",
+    "subject": "Prospective Master\u2019s by Research Student in Microbiome and Metagenomics",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5428,7 +5428,7 @@
     "university": "The University of Sydney",
     "country": "Australia",
     "email": "tanya.golubchik@sydney.edu.au",
-    "subject": "Prospective Master’s by Research Student in Pathogen Genomics and Genomic Epidemiology",
+    "subject": "Prospective Master\u2019s by Research Student in Pathogen Genomics and Genomic Epidemiology",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5445,7 +5445,7 @@
     "university": "The University of Queensland",
     "country": "Australia",
     "email": "scott.beatson@uq.edu.au",
-    "subject": "Prospective Master’s by Research Student in Bacterial Pathogenomics and Antimicrobial Resistance",
+    "subject": "Prospective Master\u2019s by Research Student in Bacterial Pathogenomics and Antimicrobial Resistance",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5462,7 +5462,7 @@
     "university": "The University of Melbourne",
     "country": "Australia",
     "email": "jason.kwong@unimelb.edu.au",
-    "subject": "Prospective Master’s by Research Student in Healthcare Associated Infection and Microbial Genomics",
+    "subject": "Prospective Master\u2019s by Research Student in Healthcare Associated Infection and Microbial Genomics",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5479,7 +5479,7 @@
     "university": "UNSW Sydney",
     "country": "Australia",
     "email": "r.lan@unsw.edu.au",
-    "subject": "Prospective Master’s by Research Student in Bacterial Genomics and Antimicrobial Resistance",
+    "subject": "Prospective Master\u2019s by Research Student in Bacterial Genomics and Antimicrobial Resistance",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5496,7 +5496,7 @@
     "university": "The University of Newcastle, Australia",
     "country": "Australia",
     "email": "verlaine.timms@newcastle.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbial Genomics and Antimicrobial Resistance",
+    "subject": "Prospective Master\u2019s by Research Student in Microbial Genomics and Antimicrobial Resistance",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -5513,7 +5513,7 @@
     "university": "the University of the Sunshine Coast",
     "country": "Australia",
     "email": "eprice@usc.edu.au",
-    "subject": "Prospective Master’s by Research Student in Microbial Genomics and Antimicrobial Resistance",
+    "subject": "Prospective Master\u2019s by Research Student in Microbial Genomics and Antimicrobial Resistance",
     "status": "sent",
     "dateCreated": "2026-10-25",
     "timestamp": 1792931485,
@@ -6011,7 +6011,7 @@
     "timestamp": 1793690642,
     "status": "replied - rejected",
     "replyReceived": true,
-    "replySummary": "Thank you for reaching out and for your interest in my lab. I am not taking on additional people at this time​, but I wish you the very best in your academic and research pursuits. Sincerely, David Guttman ------------------------------ David S. Guttman Professor, Department of Cell & Systems Biology Director, Centre for the Analysis of Genome Evolution & Function University of Toronto ________________________________ From: Md Abu Ahsan Gilman <gilman5519@stu.gau.edu.bd> Sent: Monday, November 2",
+    "replySummary": "Thank you for reaching out and for your interest in my lab. I am not taking on additional people at this time\u200b, but I wish you the very best in your academic and research pursuits. Sincerely, David Guttman ------------------------------ David S. Guttman Professor, Department of Cell & Systems Biology Director, Centre for the Analysis of Genome Evolution & Function University of Toronto ________________________________ From: Md Abu Ahsan Gilman <gilman5519@stu.gau.edu.bd> Sent: Monday, November 2",
     "replyDate": "2026-11-02",
     "replyNote": "Explicitly reports no current capacity, funding, or student opening.",
     "lastSentMessageId": "1a19c83698337cdd",
@@ -6037,7 +6037,7 @@
   {
     "id": "mail-fabrice.jean-pierre@usherbrooke.ca",
     "name": "Fabrice Jean-Pierre",
-    "university": "Université de Sherbrooke",
+    "university": "Universit\u00e9 de Sherbrooke",
     "country": "Canada",
     "email": "fabrice.jean-pierre@usherbrooke.ca",
     "subject": "Prospective PhD Student in Antimicrobial Resistance and Polymicrobial Microbiomes",
@@ -6045,7 +6045,7 @@
     "timestamp": 1793690642,
     "status": "replied - rejected",
     "replyReceived": true,
-    "replySummary": "Hi- Thank you for your interest. I am not recruiting. Best of luck in your research Fabrice ------------------------------------ Fabrice Jean-Pierre, Ph.D. (he/him/his) Assistant Professor/Professeur adjoint D8-1036 (lab), D8-1072 (office/bureau) 2500 boul. de l’Université Sherbrooke (QC), Canada, J1K 2R1 Université de Sherbrooke Ph/Tel: 819-821-8000 #63178 Email: fabrice.jean-pierre@usherbrooke.ca<mailto:fabrice.jean.pierre@usherbrooke.ca> @FabriceJPierre<https://bsky.app/profile/fabricejpierre",
+    "replySummary": "Hi- Thank you for your interest. I am not recruiting. Best of luck in your research Fabrice ------------------------------------ Fabrice Jean-Pierre, Ph.D. (he/him/his) Assistant Professor/Professeur adjoint D8-1036 (lab), D8-1072 (office/bureau) 2500 boul. de l\u2019Universit\u00e9 Sherbrooke (QC), Canada, J1K 2R1 Universit\u00e9 de Sherbrooke Ph/Tel: 819-821-8000 #63178 Email: fabrice.jean-pierre@usherbrooke.ca<mailto:fabrice.jean.pierre@usherbrooke.ca> @FabriceJPierre<https://bsky.app/profile/fabricejpierre",
     "replyDate": "2026-11-02",
     "replyNote": "Explicitly reports no current capacity, funding, or student opening.",
     "lastSentMessageId": "1a19c9f31ff24153",
@@ -6118,8 +6118,8 @@
   },
   {
     "id": "gmail-1a19c4d65ae3c4ae",
-    "name": "Geneviève Pepin",
-    "university": "Université du Québec à Trois-Rivières",
+    "name": "Genevi\u00e8ve Pepin",
+    "university": "Universit\u00e9 du Qu\u00e9bec \u00e0 Trois-Rivi\u00e8res",
     "country": "Canada",
     "email": "genevieve.pepin3@uqtr.ca",
     "subject": "Prospective MSc Student in Innate Immunity and Infection Inflammation",
@@ -6134,8 +6134,8 @@
   },
   {
     "id": "gmail-1a19c4d65a6b3666",
-    "name": "Réjean Tremblay",
-    "university": "Université du Québec à Rimouski",
+    "name": "R\u00e9jean Tremblay",
+    "university": "Universit\u00e9 du Qu\u00e9bec \u00e0 Rimouski",
     "country": "Canada",
     "email": "rejean_tremblay@uqar.ca",
     "subject": "Prospective MSc Student in Aquaculture and Larval Ecophysiology",
@@ -6150,7 +6150,7 @@
   },
   {
     "id": "gmail-1a19c4d659ac09ce",
-    "name": "Benoît Cassone",
+    "name": "Beno\u00eet Cassone",
     "university": "Brandon University",
     "country": "Canada",
     "email": "cassoneb@brandonu.ca",
@@ -6199,7 +6199,7 @@
   {
     "id": "gmail-1a19c4d652ce7c86",
     "name": "Rym Ben Sallem",
-    "university": "Université Sainte-Anne",
+    "university": "Universit\u00e9 Sainte-Anne",
     "country": "Canada",
     "email": "rym.bensallem@usainteanne.ca",
     "subject": "Prospective Graduate Student in Antimicrobial Resistance and Bacterial Pathogenesis",
@@ -6342,7 +6342,7 @@
   },
   {
     "id": "gmail-1a19c83691322600",
-    "name": "Luz Adriana Puentes Jácome",
+    "name": "Luz Adriana Puentes J\u00e1come",
     "university": "York University",
     "country": "Canada",
     "email": "lpuentes@yorku.ca",
@@ -6385,7 +6385,7 @@
     "timestamp": 1775210400,
     "status": "replied - neutral",
     "replyReceived": true,
-    "replySummary": "Confirmed that a DVM qualifies for the Master’s Degree in Precision Livestock Farming. The 2027 procedure was not yet available; applications use Universitaly. Fifteen non-EU positions were described, with free shared accommodation and meals at Improsta farm; selection may be by ranking if applications exceed positions.",
+    "replySummary": "Confirmed that a DVM qualifies for the Master\u2019s Degree in Precision Livestock Farming. The 2027 procedure was not yet available; applications use Universitaly. Fifteen non-EU positions were described, with free shared accommodation and meals at Improsta farm; selection may be by ranking if applications exceed positions.",
     "replyDate": "2026-04-04",
     "replyNote": "Reply received 2026-04-04: DVM eligible; Universitaly pre-enrolment; 15 non-EU positions; free shared accommodation and meals; next academic-year procedure not yet available; referred to coordinator Francesco Vinale.",
     "lastSentMessageId": "19d52c8d44a1e313",
@@ -6521,5 +6521,20 @@
     "status": "sent",
     "replyReceived": false,
     "replySummary": ""
+  },
+  {
+    "id": "prof-1797283591163",
+    "name": "Alexander Yitbarek",
+    "university": "McGill University",
+    "country": "Canada",
+    "email": "alex.yitbarek@mcgill.ca",
+    "subject": "",
+    "dateSent": null,
+    "timestamp": 1797283591,
+    "status": "not_drafted",
+    "replyReceived": false,
+    "replySummary": "",
+    "sendAfter": null,
+    "replyNote": null
   }
 ]
